@@ -22,7 +22,7 @@
 ```
 Для вычисления _sharpe ratio_ использовалась библиотека **empyrical** от Quantopian.
 ```
-empyrical.sharpe_ratio(returns=returns, annualization=1)
+    empyrical.sharpe_ratio(returns=returns, annualization=1)
 ```
 
 Параметр annualization всегда должен быть единицей. 
