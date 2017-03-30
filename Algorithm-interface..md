@@ -30,12 +30,13 @@ This method is needed to train your algorithm and make it able to predict someth
 
 @param pd_frames_list
 is pandas dataframe in following format (just like Yahoo Finance provides us):
-    #   ____________________________________________________________  
-    #  | Date       | Open | High | Low | Close | Volume | Adj close| 
-    #  | -----------|------|------|-----|-------|--------|----------| 
-    #  | 2000-02-18 | 32.2 | 45.7 | ... |  ...  |  ....  |   ...    | 
-    #  |------------|------|------|-----|-------|--------|----------| 
-    #  | %Y-%m-%d   | ...  | ...  | ... |  ...  |  ....  |   ...    |
+
+   ____________________________________________________________  
+  | Date       | Open | High | Low | Close | Volume | Adj close| 
+  | -----------|------|------|-----|-------|--------|----------| 
+  | 2000-02-18 | 32.2 | 45.7 | ... |  ...  |  ....  |   ...    | 
+  |------------|------|------|-----|-------|--------|----------| 
+  | %Y-%m-%d   | ...  | ...  | ... |  ...  |  ....  |   ...    |
 
 Each dataframe is representation of historical data of ONE asset. Names of assets we consider are provided by 'names_list' argument.
 
