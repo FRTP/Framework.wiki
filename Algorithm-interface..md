@@ -21,13 +21,12 @@
     
             return [assets_to_buy, counts_to_buy]
 
-There are two essential methods we need:
-1) 
-    def fit(self, pd_frames_list, names_list)
+### There are two essential methods we need:
+#### 1.  def fit(self, pd_frames_list, names_list)
 This method is needed to train your algorithm and make it able to predict something.
 
-@param pd_frames_list
-is pandas dataframe in following format (just like Yahoo Finance provides us):
+
+**@param pd_frames_list** is pandas dataframe in following format (just like Yahoo Finance provides us):
 
    ____________________________________________________________  
   | Date       | Open | High | Low | Close | Volume | Adj close| 
@@ -40,3 +39,5 @@ Each dataframe is representation of historical data of ONE asset. Names of asset
 
 @param names_list
 is the list of names of assets we are provided by 'pd_frames_list' argument respectively.
+
+#### 2. Something else
