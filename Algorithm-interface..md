@@ -1,6 +1,5 @@
 # Algorithm interface.
 
-'''
     class Algorithm:
         def __init__(self):
             pass
@@ -21,7 +20,6 @@
             counts_to_buy = np.ones(len(names_list))
     
             return [assets_to_buy, counts_to_buy]
-'''
 
 There are two essential methods we need:
 1) 
